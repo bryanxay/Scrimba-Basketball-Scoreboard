@@ -1,0 +1,46 @@
+@font-face {
+  font-family: 'cursed';
+  src: URL('./font/CursedTimerUlil-Aznm.ttf') format('truetype');
+}
+
+body {
+    margin: 0;
+    background-color: #1F2937;
+}
+
+.container {
+    margin: 50px 25px;
+    padding: 5px 5px;
+    display: flex;
+    justify-content: space-around;
+    background-color: #1B244A;
+    border: 3px solid #F9FAFB;
+    border-radius: 10px; 
+}
+
+.home, .guest{
+    text-align: center;
+    color: #F9FAFB;
+    font-size: 25px;
+    text-shadow: 3px 0px 1px #080001;
+}
+
+#homescore-el, #guestscore-el{
+    margin: 5px 10px 10px 5px;
+    padding: 25px 25px;
+    background-color: #111827;
+    color: #E11D48;
+    font-family: "cursed";
+    font-size: 50px;
+    text-shadow: 1px 0px 2px #F9FAFB;
+}
+
+button{
+    margin: 5px; 
+    padding: 10px 10px;
+    background-color: #0369A1;
+    color: #E5E7EB;
+    font-family: "cursed";
+    font-size: 15px;
+    text-shadow: 1px 0px 0px #1F2937;
+}
